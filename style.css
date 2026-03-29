@@ -1,0 +1,66 @@
+.wrapper {
+    display: flex;
+    gap: 50px;
+    padding: 40px;
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.panel {
+    background: white;
+    padding: 15px;
+    border-radius: 10%;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.color {
+    width: 50px;
+    height: 50px;
+    border-radius: 10%;
+    border: 2px solid black;
+}
+
+
+.center {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.row {
+    display: flex;
+    gap: 15px;
+}
+
+.box {
+    border: 2px solid black;
+    background: white;
+    width: 150px;
+    height: 150px;
+
+
+}
+
+.panell {
+    background: white;
+    padding: 15px;
+    border-radius: 10%;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+.roww {
+    display: flex;
+    gap: 15px;
+
+}
